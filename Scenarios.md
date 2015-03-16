@@ -4,5 +4,10 @@ Anders har blivit inbjuden på en fest som snart kommer att ske och han vill ver
 
 ## Scenario 2: Ricky Lundvall 
 
-Ricky har precis fått reda på hans betyg vilket gjort så han vaknat till när det gäller skolan, för att lyckas höja sitt betyg så måste han ta hjälp utav lärare men eftersom lärarna oftast är väldigt upptagna under skoltid så tar han hjälp utav dem på hans fritid genom att göra en uppgift för att sedan lämna in den i feedback 
+Ricky har precis fått reda på hans betyg vilket gjort så han vaknat till när det gäller skolan, för att lyckas höja sitt betyg så måste han ta hjälp utav lärare men eftersom lärarna oftast är väldigt upptagna under skoltid så tar han hjälp utav dem på hans fritid genom att göra en uppgift för att sedan lämna in den i feedback mappen så en lärare kan rätta den och lämna tillbaka med feedback. Det här kommer att göra så han får tillbaka en rättad version av sin uppgift och han kommer att kunna använda sig utav den här mappen tills han får ett E eller högre betyg om han vill det.
+
+## Scenario 3: Gunilla Gustavson
+
+Gunillas föräldrar har tvingat hon att få bättre betyg för att hon ska få träffa sina kompisar, hon däremot vill verkligen inte spendera tiden på att göra det så hon frågar lärarna om hur hon ska göra för att höja sina betyg på lättaste sätten och det dom svarar med är att hon bör gå in på betygsmatrisen och titta på vad hon tidigare har fått för betyg under projekten för att sedan förbättra dem med hjälp utav feedback mappen så hon kan höja betygen.
+
 
