@@ -3,7 +3,7 @@
 
 
 ## 1.1 Kundbeskrivning
-Skolan är ett friskole gymnasium som har 124 elever och 15 lärare som har haft stora problem med att ge ut information till eleverna men även lärarna. Skolan heter ESRWFS(EleverSomRökerWeedFörSwag)och ligger i Tullinge.
+Skolan är ett friskole gymnasium som har 124 elever och 15 lärare som har haft stora problem med att ge ut information till eleverna men även lärarna. Skolan heter ESHS(EleverSomHarSwag)och ligger i Tullinge.
 
 
 ## 1.2 Målgrupp, Personas och Scenarios
