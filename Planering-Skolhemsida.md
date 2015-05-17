@@ -16,8 +16,12 @@ Målet med hemsidan är att fixa till alla problem som det har varit med att kun
 ## 1.3 Mockup
 
 ### 1.3.1 CRAP & Rule of Thirds
+Jag kommer fixa till så att det man ska fokusera på först är det man kommer att se först, med andra ord jag kommer göra så att jag följer CRAP så att folk ser det jag vill att dem ska se. För att lyckas med det så kommer jag placera det mer viktiga i mitten så man märker av det och blir det första man ser när man går in på sidan.
+
+När det gäller Rule of Thirds så kommer jag att placera det man ska fokusera mer på så det följer Rule of thirds så bra som det går, men även göra det för att få folk att inte fokusera på något som jag anser är mindre viktigt på bilden.
 
 ### 1.3.2 Färgteman
+När det gäller färgteman så kommer jag att använda mig av ett mono färgtema då färger kommer vara väldigt lika varandra, jag kommer ta hjälp av olika färgtema hemsidor för att försöka få det så bra som möjligt. Det jag hade tänkt mig är något i stilen av ljusblå men ändå lite åt grå hållet.
 
 ## 1.4 Flödescchema / Sitemap
 
